@@ -21,10 +21,11 @@ namespace BasicQueuingCashier
         {
             try
             {
-
+                lblDisplayQueue.Text = CashierClass.CashierQueue.Peek();
+                CashierClass.CashierQueue.Dequeue(); //remove the customer from queue
             } catch
             {
-
+                lblDisplayQueue.Text = "No queue.";
             }
         }
     }
